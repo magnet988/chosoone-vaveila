@@ -1,2 +1,3 @@
 # chosoone-vaveila
-be qalenooi gooyand
+be qalenooi gooyand 
+edit: q edit to gh
